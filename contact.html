@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Us - Smart Future School</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <header>
+    <center><h1>Smart Future School</h1></center>
+    <p><center><em>Student Admission Information Portal</em></center></p>
+    <hr>
+    <nav><center>
+        <a href="index.html">Home</a> |  
+        <a href="about.html">About Us</a> |
+        <a href="admission.html">Admission Process</a> |
+        <a href="courses.html">Courses Offered</a> |
+        <a href="contact.html">Contact Us</a>
+        </center>
+    </nav>
+    <hr>
+</header>
+
+<hr>
+
+
+
+
+<main>
+    <section>
+        <center><h2><u>School Contact Details</h2></u> </center>
+        <address><center>
+            Smart Future School<br>
+            123, Learning Street,<br>
+            Education Nagar,<br>
+            City Name - 560001<br>
+            Phone: +91-98765 43210<br>
+            Email: smartfutureschool@example.com
+            </center>
+        </address>
+    </section>
+    <hr>
+
+    <section>
+       <u> <h2>Basic Enquiry Form</h2></u>
+        <p>Please fill this simple form for any admission-related enquiries:</p>
+
+        <form action="#" method="post">
+            <fieldset>
+                <legend>Student Details</legend>
+                <label for="sname">Student Name:</label><br>
+                <input type="text" id="sname" name="student_name" required><br><br>
+
+                <label for="class">Class Interested In:</label><br>
+                <select id="class" name="class_interested">
+                    <option value="">--Select--</option>
+                    <option value="LKG">LKG</option>
+                    <option value="UKG">UKG</option>
+                    <option value="1-5">Class 1 - 5</option>
+                    <option value="6-8">Class 6 - 8</option>
+                    <option value="9-10">Class 9 - 10</option>
+                </select><br><br>
+            </fieldset>
+
+            <fieldset>
+                <legend>Parent / Guardian Details</legend>
+                <label for="pname">Parent / Guardian Name:</label><br>
+                <input type="text" id="pname" name="parent_name" required><br><br>
+
+                <label for="phone">Phone Number:</label><br>
+                <input type="tel" id="phone" name="phone" maxlength="10"><br><br>
+
+                <label for="email">Email ID:</label><br>
+                <input type="email" id="email" name="email"><br><br>
+
+                <span>Preferred Contact Method:</span><br>
+                <input type="radio" id="contact_phone" name="contact_method" value="phone" checked>
+                <label for="contact_phone">Phone</label><br>
+                <input type="radio" id="contact_email" name="contact_method" value="email">
+                <label for="contact_email">Email</label><br><br>
+            </fieldset>
+
+            <fieldset>
+                <legend>Your Message</legend>
+                <label for="message">Enquiry / Question:</label><br>
+                <textarea id="message" name="message" rows="4" cols="40"></textarea><br><br>
+
+                <input type="checkbox" id="visit" name="visit">
+                <label for="visit">I would like to visit the school campus.</label><br><br>
+            </fieldset>
+
+            <input type="submit" value="Submit Enquiry">
+            <input type="reset" value="Clear Form">
+        </form>
+    </section>
+
+    <section>
+        <h2>Back to Other Pages</h2>
+        <ul>
+            <li><a href="admission.html">View Admission Process</a></li>
+            <li><a href="courses.html">See Courses Offered</a></li>
+        </ul>
+    </section>
+</main>
+
+<footer>
+    <hr>
+    <p>&copy; 2025 Smart Future School | Contact &amp; Enquiry</p>
+</footer>
+<script src="script.js"></script>
+
+</body>
+</html>
